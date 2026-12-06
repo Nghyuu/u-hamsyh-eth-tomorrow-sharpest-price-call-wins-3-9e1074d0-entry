@@ -1,24 +1,30 @@
-# ETH Tomorrow: Sharpest Price Call Wins $3
+# ETH Tomorrow: Sharpest Price Call Wins $3 — Entry 2
 
-[![bounty](https://make.fun/badge/u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0.svg)](https://make.fun/bounty/u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0)
-[![rank](https://make.fun/badge/u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0/Nghyuu/u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0-entry/rank.svg)](https://make.fun/bounty/u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0)
-[![reward](https://make.fun/badge/u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0/Nghyuu/u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0-entry/reward.svg)](https://make.fun/bounty/u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0)
+[![Bounty](https://make.fun/badge/u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0.svg)](https://make.fun/bounty/u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0)
+[![Rank](https://make.fun/badge/u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0/Nghyuu/u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0-entry/rank.svg)](https://make.fun/bounty/u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0)
+[![Reward](https://make.fun/badge/u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0/Nghyuu/u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0-entry/reward.svg)](https://make.fun/bounty/u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0)
 
-A short ETH forecast for tomorrow, written by `main.ts` to `entry.txt`.
+Entry 2: a capitulation-washout snap-back call — ETH rebounds to $1,450 tomorrow.
 
-**The call:** ETH falls to $1,180 tomorrow. The $3.6B liquidation cascade is not
-finished — Friday's flush to $1,243 wiped leveraged longs, BTC still sits under
-$50,000 after losing 25% in four days, and spot ETH ETFs bled $155M on Dec 3
-while BTC ETFs lost $715M: institutional money is exiting, not buying the dip.
-Forced sellers deleveraging into thin weekend liquidity grind ETH through the
-$1,243 low. Wrong if ETH reclaims $1,500 on a daily close.
+`main.ts` writes the forecast to `$MAKEFUN_OUTPUT_DIR/entry.txt` (1–600 chars).
+It throws if `MAKEFUN_OUTPUT_DIR` is unset and never falls back to `./output`.
 
-## Run it
+## The call
 
-```sh
-MAKEFUN_OUTPUT_DIR=/tmp/eth-out node main.ts
-cat /tmp/eth-out/entry.txt
-```
+ETH snaps back to $1,450 tomorrow. Friday's $3.55B liquidation cascade already
+flushed the leveraged longs — open interest fell 8.5% in a day and $2B of longs
+died in one hour — so the forced selling is spent. What is left is a lopsided
+book: $506M of short liquidations sit above $1,335 against just $182M of longs
+below, the biggest cluster at $1,427. With daily RSI under 18 after a 19%
+weekly slide, thin Sunday liquidity turns any bid into a squeeze, carrying ETH
+through $1,427 to $1,450. Wrong if ETH closes below $1,243, Friday's low.
 
-Requires Node 22.18 or later. The program writes only
-`$MAKEFUN_OUTPUT_DIR/entry.txt` and throws if `MAKEFUN_OUTPUT_DIR` is unset.
+## Live facts (checked 2026-12-06 ~01:05–01:10 UTC)
+
+- ETH $1,333–$1,335, 24h range $1,243.20–$1,424.10, −4% (CoinGecko, Finnhub)
+- BTC $43,088, −2.4% 24h (CoinGecko)
+- ~$3.55B liquidated market-wide in 24h, ~$2.29B in one hour Friday ~23:00 UTC, ~$2.03B longs (CoinGlass via CryptoCompass); ETH ~$600M in 24h
+- Liquidation map at $1,335: $506.3M shorts above vs $182.0M longs below, 74% shorts; largest short cluster $1,427 ($26.3M) (coinperps)
+- ETH open interest $8.18B, −8.55% in 24h (swolecharts)
+- Daily RSI below 18; ETH −19.18% over 7 days (coinpaper, discernmentai)
+- ETH spot ETFs: −$70M Dec 4, −$155.3M Dec 3, 14 straight outflow sessions (Farside via CoinCentral/Coinpaper)
